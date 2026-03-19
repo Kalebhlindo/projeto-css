@@ -1,0 +1,37 @@
+*{
+    border-radius: 10px;
+}
+#title{
+    text-align: center;
+    color: black;
+    background-color: rgb(157, 143, 188);
+}
+ .veiculos{
+    color: white;
+    background-color: white;
+    margin: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+ }
+ #bicicleta{
+    background-color: black;
+ }
+ strong{
+    color: yellow;
+ }
+ button{
+    color:black;
+    background-color: gray;
+    padding: 10px;
+ }
+ #Carros{
+    background-color: black;
+ }
+ strong{
+    color: yellow;
+ }
+ button{
+ color: black;
+ background-color: gray;
+ padding: 10px;
+ }
